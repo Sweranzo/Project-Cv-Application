@@ -1,0 +1,59 @@
+.cv-list {
+  display: grid;
+  gap: 14px;
+}
+
+.cv-card {
+  min-width: 0;
+  padding: 20px;
+  overflow-wrap: anywhere;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgb(27 42 66 / 5%);
+}
+
+.cv-card > h2 {
+  margin: 0 0 16px;
+  font-size: 1.25rem;
+}
+
+.cv-card-section {
+  padding: 12px 0;
+  border-top: 1px solid #edf0f5;
+}
+
+.cv-card-section h3 {
+  margin: 0 0 8px;
+  color: #475467;
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cv-card-section p {
+  margin: 5px 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.cv-card-section strong {
+  color: #344054;
+}
+
+.cv-card-actions {
+  display: flex;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #edf0f5;
+}
+
+.cv-card-actions .secondary-button {
+  color: #475467;
+  background: #eef1f6;
+}
+
+.cv-card-actions .secondary-button:hover {
+  background: #e0e5ed;
+}

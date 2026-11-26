@@ -1,0 +1,84 @@
+.cv-form {
+  display: grid;
+  gap: 16px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  box-shadow: 0 12px 36px rgb(27 42 66 / 6%);
+}
+
+.cv-form section {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px 14px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.cv-form section h2 {
+  grid-column: 1 / -1;
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.cv-form label {
+  align-self: end;
+  color: #475467;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.cv-form input {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 11px;
+  color: #182230;
+  background: #fbfcfe;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.cv-form input:focus {
+  background: #fff;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgb(49 87 200 / 13%);
+}
+
+.cv-form button,
+.cv-card-actions button {
+  padding: 10px 14px;
+  color: #fff;
+  font-weight: 650;
+  background: var(--color-accent);
+  border: 0;
+  border-radius: 8px;
+}
+
+.cv-form button:hover,
+.cv-card-actions button:hover {
+  background: #2445aa;
+}
+
+.cv-form > p {
+  min-height: 1em;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 480px) {
+  .cv-form {
+    padding: 18px;
+  }
+
+  .cv-form section {
+    grid-template-columns: 1fr;
+  }
+
+  .cv-form section h2 {
+    grid-column: auto;
+  }
+}
